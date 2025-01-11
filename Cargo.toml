@@ -1,0 +1,15 @@
+[package]
+name = "magick_world"
+version = "0.1.0"
+authors = ["Jack Arthur Harrhy <me@jackharrhy.com>"]
+license = "MIT"
+edition = "2021"
+rust-version = "1.80"
+
+[dependencies]
+eframe = "0.30.0"
+egui-snarl = "0.6.0"
+egui_extras = { version = "0.30.0", features = ["default", "image"] }
+magick_rust = "1.0.0"
+rfd = "0.15.2"
+serde = { version = "1.0.217", features = ["derive"] }
